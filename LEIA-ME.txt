@@ -1,0 +1,5 @@
+Coloque as imagens na pasta images/ com estes nomes:
+  logo.png            -> logo da AMDEF (Facebook da AMDEF)
+  quem-somos-1.jpg    -> imagem da matéria do Correio do Povo
+  quem-somos-2.jpg    -> imagem do Facebook da AMDEF
+Abra index.html no navegador.

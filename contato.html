@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AMDEF - Associação Municipal dos Deficientes Físicos de Farroupilha: acessibilidade, inclusão e dignidade.">
+<title>Contato | AMDEF Farroupilha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" aria-label="AMDEF - página inicial">
+      <img src="images/logo.png" alt="Logotipo da AMDEF" data-fallback="AMDEF">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navList">☰</button>
+    <nav aria-label="Menu principal">
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="quem-somos.html">A AMDEF</a></li>
+        <li><a href="index.html#diretoria">Diretoria</a></li> <!-- ADICIONE ESTA LINHA -->
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="curriculos.html">Banco de Currículos PcD</a></li>
+        <li><a href="contato.html" class="btn" aria-current="page">Contato</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌙</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<header class="hero small"><div class="container"><h1>Contato</h1><p>Estamos prontos para ouvir você.</p></div></header>
+<main>
+<section class="section container">
+  <div class="split" style="align-items:flex-start">
+    <div>
+      <h2>Fale com a AMDEF</h2>
+      <p class="lead">Dúvidas, pedidos de equipamentos, parcerias ou voluntariado? Envie sua mensagem.</p>
+      <ul class="info-list">
+        <li>📍 Farroupilha — RS</li>
+        <li>📞 (54) 0000-0000 <small>(substituir pelo telefone real)</small></li>
+        <li>✉️ contato@amdef.org.br <small>(substituir pelo e-mail real)</small></li>
+        <li>👍 <a href="https://www.facebook.com/amdeffarroupilha/" target="_blank" rel="noopener">facebook.com/amdeffarroupilha</a></li>
+      </ul>
+    </div>
+    <form class="form-box" id="formContato" novalidate>
+      <div class="msg" role="status"></div>
+      <div class="field"><label for="n-nome">Nome</label><input type="text" id="n-nome" name="nome" autocomplete="name"><span class="erro" role="alert"></span></div>
+      <div class="field"><label for="n-email">E-mail</label><input type="email" id="n-email" name="email" autocomplete="email"><span class="erro" role="alert"></span></div>
+      <div class="field"><label for="n-assunto">Assunto</label><select id="n-assunto" name="assunto"><option value="">Selecione...</option><option>Equipamentos ortopédicos</option><option>Parcerias</option><option>Voluntariado</option><option>Outros</option></select><span class="erro" role="alert"></span></div>
+      <div class="field"><label for="n-msg">Mensagem</label><textarea id="n-msg" name="mensagem"></textarea><span class="erro" role="alert"></span></div>
+      <button type="submit" class="btn">Enviar mensagem</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>AMDEF</h3>
+        <p>Associação Municipal dos Deficientes Físicos de Farroupilha. Entidade privada sem fins lucrativos, voltada à representação, defesa de direitos e inclusão de pessoas com deficiência física.</p>
+      </div>
+      <div>
+        <h3>Navegue</h3>
+        <ul><li><a href="index.html">Início</a></li><li><a href="quem-somos.html">A AMDEF</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="curriculos.html">Banco de Currículos PcD</a></li><li><a href="contato.html">Contato</a></li></ul>
+      </div>
+      <div>
+        <h3>Acompanhe</h3>
+        <ul>
+          <li><a href="https://www.facebook.com/amdeffarroupilha/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/reel/DKcS3tVNWjH/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.ofarroupilha.com.br/tag/amdef/" target="_blank" rel="noopener">Notícias no O Farroupilha</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="ano">2026</span> AMDEF Farroupilha — Trabalho acadêmico, Desenvolvimento Web (IFRS Farroupilha).</p>
+  </div>
+</footer>
+</body>
+</html>

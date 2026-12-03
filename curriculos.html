@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AMDEF - Associação Municipal dos Deficientes Físicos de Farroupilha: acessibilidade, inclusão e dignidade.">
+<title>Banco de Currículos PcD | AMDEF Farroupilha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" aria-label="AMDEF - página inicial">
+      <img src="images/logo.png" alt="Logotipo da AMDEF" data-fallback="AMDEF">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navList">☰</button>
+    <nav aria-label="Menu principal">
+      <ul class="nav-list" id="navList">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="quem-somos.html">A AMDEF</a></li>
+          <li><a href="index.html#diretoria">Diretoria</a></li> <!-- ADICIONE ESTA LINHA -->
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="curriculos.html" class="active" aria-current="page">Banco de Currículos PcD</a></li>
+          <li><a href="contato.html" class="btn">Contato</a></li>
+          <li><button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌙
+    </button>
+          </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<header class="hero small"><div class="container"><h1>Banco de Currículos PcD</h1><p>Conectando talentos a oportunidades de trabalho.</p></div></header>
+<main>
+<section class="section container">
+  <h2>Cadastre seu currículo</h2>
+  <p class="lead">Preencha o formulário e entre para o Banco de Currículos PcD. As informações serão usadas apenas para aproximar candidatos de oportunidades.</p>
+  <form class="form-box" id="formCurriculo" novalidate>
+    <div class="msg" role="status"></div>
+    <div class="form-row">
+      <div class="field"><label for="c-nome">Nome completo</label><input type="text" id="c-nome" name="nome" autocomplete="name"><span class="erro" role="alert"></span></div>
+      <div class="field"><label for="c-email">E-mail</label><input type="email" id="c-email" name="email" autocomplete="email"><span class="erro" role="alert"></span></div>
+    </div>
+    <div class="form-row">
+      <div class="field"><label for="c-tel">Telefone / WhatsApp</label><input type="tel" id="c-tel" name="telefone" placeholder="(54) 99999-9999"><span class="erro" role="alert"></span></div>
+      <div class="field"><label for="c-nasc">Data de nascimento</label><input type="date" id="c-nasc" name="nascimento"><span class="erro" role="alert"></span></div>
+    </div>
+    <div class="field"><label for="c-tipo">Tipo de deficiência</label>
+      <select id="c-tipo" name="tipo"><option value="">Selecione...</option><option>Física</option><option>Visual</option><option>Auditiva</option><option>Intelectual</option><option>Múltipla</option><option>Outra</option></select><span class="erro" role="alert"></span></div>
+    <fieldset class="field"><legend>Escolaridade</legend>
+      <div class="opcoes"><label><input type="radio" name="escolaridade" value="fundamental"> Fundamental</label><label><input type="radio" name="escolaridade" value="medio"> Médio</label><label><input type="radio" name="escolaridade" value="superior"> Superior</label></div><span class="erro" role="alert"></span></fieldset>
+    <fieldset class="field"><legend>Áreas de interesse</legend>
+      <div class="opcoes"><label><input type="checkbox" name="area" value="administrativo"> Administrativo</label><label><input type="checkbox" name="area" value="atendimento"> Atendimento</label><label><input type="checkbox" name="area" value="industria"> Indústria</label><label><input type="checkbox" name="area" value="tecnologia"> Tecnologia</label><label><input type="checkbox" name="area" value="outros"> Outros</label></div><span class="erro" role="alert"></span></fieldset>
+    <div class="field"><label for="c-resumo">Resumo profissional</label><textarea id="c-resumo" name="resumo" placeholder="Experiências, cursos e habilidades..."></textarea><span class="erro" role="alert"></span></div>
+    <div class="field"><label for="c-arq">Anexar currículo (opcional)</label><input type="file" id="c-arq" name="arquivo" accept=".pdf,.doc,.docx"><span class="erro"></span></div>
+    <div class="field"><label class="opcoes"><input type="checkbox" name="lgpd"> Autorizo o uso dos meus dados para fins de recrutamento (LGPD).</label><span class="erro" role="alert"></span></div>
+    <button type="submit" class="btn">Enviar cadastro</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>AMDEF</h3>
+        <p>Associação Municipal dos Deficientes Físicos de Farroupilha. Entidade privada sem fins lucrativos, voltada à representação, defesa de direitos e inclusão de pessoas com deficiência física.</p>
+      </div>
+      <div>
+        <h3>Navegue</h3>
+        <ul><li><a href="index.html">Início</a></li><li><a href="quem-somos.html">A AMDEF</a></li><li><a href="projetos.html">Projetos</a></li><li><a href="curriculos.html">Banco de Currículos PcD</a></li><li><a href="contato.html">Contato</a></li></ul>
+      </div>
+      <div>
+        <h3>Acompanhe</h3>
+        <ul>
+          <li><a href="https://www.facebook.com/amdeffarroupilha/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/reel/DKcS3tVNWjH/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.ofarroupilha.com.br/tag/amdef/" target="_blank" rel="noopener">Notícias no O Farroupilha</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="ano">2026</span> AMDEF Farroupilha — Trabalho acadêmico, Desenvolvimento Web (IFRS Farroupilha).</p>
+  </div>
+</footer>
+</body>
+</html>

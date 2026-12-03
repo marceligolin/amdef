@@ -1,0 +1,169 @@
+/* ===== 1. VARIÁVEIS / TEMAS ===== */
+:root{--primary:#0f766e;--primary-dark:#0b4f4a;--on-primary:#fff;--bg:#f8fafc;--card:#fff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--danger:#dc2626;--ok:#15803d;--radius:16px;--shadow:0 6px 24px rgba(15,23,42,.08)}
+[data-theme="dark"]{--primary:#2dd4bf;--on-primary:#06201d;--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--border:#334155;--danger:#f87171;--ok:#4ade80;--shadow:0 6px 24px rgba(0,0,0,.4)}
+
+/* ===== 2. RESET E BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .3s,color .3s}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+.container{width:min(1180px,92%);margin-inline:auto}
+.section{padding:72px 0}
+.section h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:12px;letter-spacing:-.02em}
+.section .lead{color:var(--muted);max-width:62ch;margin-bottom:36px}
+
+/* ===== 3. CABEÇALHO E NAVEGAÇÃO ===== */
+.site-header{background:var(--card);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--border)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.25rem;color:var(--primary)}
+.brand img{width:120px;height:120px;object-fit:contain}
+.nav-list{display:flex;align-items:center;gap:32px}
+.nav-list a{font-weight:600;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
+.nav-list a:hover,.nav-list a.active{border-color:var(--primary);color:var(--primary)}
+.nav-list a.btn{border:0;padding:14px 28px;color:var(--on-primary)}
+.menu-toggle,.theme-toggle{background:none;border:1px solid var(--border);color:var(--text);border-radius:10px;width:42px;height:42px;font-size:1.15rem;cursor:pointer}
+.menu-toggle{display:none}
+
+/* ===== 4. BOTÕES ===== */
+.btn{display:inline-block;background:var(--primary);color:var(--on-primary);padding:14px 28px;border:0;border-radius:10px;font:700 1rem 'Inter',sans-serif;cursor:pointer;box-shadow:0 6px 16px rgba(15,118,110,.3);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+
+/* ===== 5. HERO (CABEÇALHO DE PÁGINA) ===== */
+.hero{position:relative;background:linear-gradient(135deg,#0f766e,#0b4f4a);color:#fff;text-align:center;padding:110px 0 150px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--bg);clip-path:polygon(0 100%,100% 100%,100% 0,0 70%)}
+.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:24px}
+.hero p{max-width:62ch;margin:0 auto 28px;font-size:1.15rem;opacity:.95}
+.hero.small{padding:80px 0 120px}
+.hero.small h1{font-size:clamp(2rem,5vw,3.2rem)}
+
+/* ===== 6. CARDS E GRADES (FLEXBOX) ===== */
+.stats{display:flex;gap:30px;margin-top:-90px;position:relative;z-index:2}
+.stat{flex:1;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:44px 20px;text-align:center;border-top:3px solid var(--primary)}
+.stat strong{display:block;font-size:3.2rem;color:var(--primary);line-height:1.1}
+.stat span{font-weight:600;font-size:.95rem}
+.grid{display:flex;flex-wrap:wrap;gap:24px}
+.card{flex:1 1 300px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:8px;font-size:1.2rem}
+.card p{color:var(--muted)}
+.card .icon{font-size:2rem;margin-bottom:12px}
+.tag{display:inline-block;background:color-mix(in srgb,var(--primary) 15%,transparent);color:var(--primary);font-size:.8rem;font-weight:700;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.split{display:flex;gap:48px;align-items:center}
+.split>*{flex:1}
+.figure img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.figure figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+.img-fallback{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:var(--border);color:var(--muted);border-radius:var(--radius);aspect-ratio:4/3;font-size:.85rem}
+.cta{background:var(--primary);color:var(--on-primary);border-radius:var(--radius);padding:48px;text-align:center}
+.cta h2{margin-bottom:10px}
+.cta .btn{background:var(--on-primary);color:var(--primary);margin-top:18px;box-shadow:none}
+.timeline{border-left:3px solid var(--primary);padding-left:24px;display:flex;flex-direction:column;gap:20px}
+.timeline h3{font-size:1.05rem}
+.timeline p{color:var(--muted)}
+
+/* ===== 7. FILTRO DE PROJETOS ===== */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filter-btn{background:var(--card);color:var(--text);border:1px solid var(--border);padding:10px 22px;border-radius:99px;font:600 .9rem 'Inter',sans-serif;cursor:pointer}
+.filter-btn.active,.filter-btn:hover{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.projeto.oculto{display:none}
+#contador{color:var(--muted);margin-bottom:16px}
+
+/* ===== 8. FORMULÁRIOS ===== */
+.form-box{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:36px;max-width:860px;margin-inline:auto}
+.form-row{display:flex;gap:20px;flex-wrap:wrap}
+.field{flex:1 1 240px;margin-bottom:20px;display:flex;flex-direction:column}
+.field label,.field legend{font-weight:600;font-size:.9rem;margin-bottom:6px}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=date],.field input[type=file],.field select,.field textarea{padding:12px 14px;border:1.5px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+.field textarea{min-height:120px;resize:vertical}
+.field.invalido input,.field.invalido select,.field.invalido textarea{border-color:var(--danger)}
+.erro{color:var(--danger);font-size:.82rem;min-height:1.1em;margin-top:4px}
+fieldset.field{border:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:8px 22px}
+.opcoes label{font-weight:400;display:flex;gap:6px;align-items:center;cursor:pointer}
+.msg{display:none;padding:16px;border-radius:10px;margin-bottom:20px;font-weight:600}
+.msg.sucesso{display:block;background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.msg.falha{display:block;background:color-mix(in srgb,var(--danger) 15%,transparent);color:var(--danger)}
+.info-list li{margin-bottom:10px}
+
+/* ===== 9. RODAPÉ ===== */
+.site-footer{background:#0b2f2c;color:#cbd5e1;padding:56px 0 24px;margin-top:40px}
+.footer-grid{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+.footer-grid>div{flex:1 1 220px}
+.footer-grid h3{color:#fff;margin-bottom:12px;font-size:1.05rem}
+.footer-grid li{margin-bottom:6px}
+.footer-grid a:hover{color:#5eead4;text-decoration:underline}
+.copy{border-top:1px solid #1f4f4a;margin-top:32px;padding-top:18px;text-align:center;font-size:.85rem}
+
+/* ===== 10. RESPONSIVO (MOBILE) ===== */
+@media (max-width:860px){
+  .menu-toggle{display:block}
+  .nav-list{display:none;position:absolute;left:0;right:0;top:84px;background:var(--card);flex-direction:column;align-items:flex-start;padding:20px 4%;gap:16px;box-shadow:var(--shadow)}
+  .nav-list.aberto{display:flex}
+  .stats,.split{flex-direction:column}
+  .split{gap:28px}
+  .hero{padding:70px 0 130px}
+  .form-box{padding:22px}
+  .cta{padding:32px 20px}
+  
+}
+/* ==========================================
+   ESTILOS ESPECÍFICOS DA DIRETORIA (AMDEF)
+   ========================================== */
+
+/* Altera o comportamento da grade apenas para a diretoria, forçando 4 colunas */
+#diretoria .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center; /* Centraliza os cards na tela */
+}
+
+.board-card {
+    text-align: center;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 240px; /* Impede que o card fique mais largo que isso */
+}
+
+.board-photo {
+    width: 200px; /* Tamanho exato das suas fotos */
+    height: 200px; 
+    aspect-ratio: 1 / 1; 
+    margin-bottom: 12px;
+    overflow: hidden;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    background-color: var(--card); 
+}
+
+.board-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.board-card h3 {
+    font-size: 0.95rem; /* Ajustado para caber melhor em colunas menores */
+    margin: 0 0 6px 0;
+    color: var(--text); 
+    font-weight: 700;
+}
+
+.role {
+    font-weight: 600;
+    color: var(--primary); 
+    margin: 0;
+    font-size: 0.78rem;
+    text-transform: uppercase; 
+    letter-spacing: 0.5px;
+}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
