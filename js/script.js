@@ -162,6 +162,39 @@ function atualizarAno() {
   if (a) a.textContent = new Date().getFullYear();
 }
 
+/* ---------- Gerenciador de Links Ativos no Menu ---------- */
+function gerenciarLinksMenu() {
+  const links = document.querySelectorAll('.nav-list a:not(.theme-toggle)');
+  const pathAtual = window.location.pathname.split('/').pop() || 'index.html';
+
+  links.forEach(link => {
+    const href = link.getAttribute('href');
+
+    // Reseta o estado inicial do link antes de checar as URLs reais
+    link.classList.remove('active');
+    link.removeAttribute('aria-current');
+
+    // 1. Regra para quando clica diretamente no link da Diretoria
+    if (link.id === 'nav-diretoria' || href === '#diretoria') {
+      link.addEventListener('click', function(e) {
+        if (pathAtual === 'index.html' || pathAtual === '') {
+          e.preventDefault();
+          links.forEach(l => l.classList.remove('active'));
+          this.classList.add('active');
+          this.setAttribute('aria-current', 'page');
+          document.getElementById('diretoria')?.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    }
+
+    // 2. Regra geral baseada no nome do arquivo HTML carregado na tela
+    if (href === pathAtual) {
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+    }
+  });
+}
+
 /* ---------- Inicialização ---------- */
 document.addEventListener('DOMContentLoaded', () => {
   iniciarTema();
@@ -172,4 +205,5 @@ document.addEventListener('DOMContentLoaded', () => {
   iniciarFormulario('formCurriculo', validarCurriculo, 'Cadastro realizado com sucesso! Seu currículo entrou no Banco de Currículos PcD.');
   tratarImagensQuebradas();
   atualizarAno();
+  gerenciarLinksMenu();
 });

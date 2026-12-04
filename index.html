@@ -19,18 +19,24 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navList">☰</button>
     <nav aria-label="Menu principal">
       <ul class="nav-list" id="navList">
-        <li><a href="index.html" class="active" aria-current="page">Início</a></li>
-        <li><a href="quem-somos.html">A AMDEF</a></li>
-        <li><a href="index.html#diretoria">Diretoria</a></li> <!-- Nova aba adicionada aqui -->
-        <li><a href="projetos.html">Projetos</a></li>
-        <li><a href="curriculos.html">Banco de Currículos PcD</a></li>
-        <li><a href="contato.html" class="btn">Contato</a></li>
+        <li><a href="index.html" id="nav-inicio" class="active" aria-current="page">Início</a></li>
+        <li><a href="quem-somos.html" id="nav-amdef">A AMDEF</a></li>
+        <li><a href="#diretoria" id="nav-diretoria">Diretoria</a></li> 
+        <li><a href="projetos.html" id="nav-projetos">Projetos</a></li>
+        <li><a href="curriculos.html" id="nav-curriculos">Banco de Currículos PcD</a></li>
+        <li><a href="contato.html" id="nav-contato" class="btn">Contato</a></li>
         <li><button class="theme-toggle" id="themeToggle" aria-label="Alternar tema claro/escuro">🌙</button></li>
       </ul>
     </nav>
   </div>
 </header>
-<header class="hero"><div class="container"><h1>Acessibilidade e Dignidade para Todos</h1><p>Conheça as ações práticas, projetos e conquests da AMDEF na comunidade de Farroupilha e região.</p></div></header>
+
+<header class="hero">
+  <div class="container">
+    <h1>Acessibilidade e Dignidade para Todos</h1>
+    <p>Conheça as ações práticas, projetos e conquistas da AMDEF na comunidade de Farroupilha e região.</p>
+  </div>
+  </header>
 <main>
 <section class="container stats" aria-label="Números da AMDEF">
   <div class="stat"><strong class="contador" data-alvo="150" data-prefixo="+">+150</strong><span>Equipamentos Ortopédicos Doados</span></div>

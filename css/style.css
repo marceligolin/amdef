@@ -21,7 +21,7 @@ ul{list-style:none}
 .brand img{width:120px;height:120px;object-fit:contain}
 .nav-list{display:flex;align-items:center;gap:32px}
 .nav-list a{font-weight:600;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
-.nav-list a:hover,.nav-list a.active{border-color:var(--primary);color:var(--primary)}
+.nav-list a:hover,.nav-list a.active{border-color:var(--primary) !important;color:var(--primary) !important}
 .nav-list a.btn{border:0;padding:14px 28px;color:var(--on-primary)}
 .menu-toggle,.theme-toggle{background:none;border:1px solid var(--border);color:var(--text);border-radius:10px;width:42px;height:42px;font-size:1.15rem;cursor:pointer}
 .menu-toggle{display:none}

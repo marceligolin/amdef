@@ -3,3 +3,9 @@ Coloque as imagens na pasta images/ com estes nomes:
   quem-somos-1.jpg    -> imagem da matéria do Correio do Povo
   quem-somos-2.jpg    -> imagem do Facebook da AMDEF
 Abra index.html no navegador.
+
+
+Caso você faça novas alterações nos arquivos no seu computador e queira atualizar o GitHub daqui para frente, você não precisará mais configurar links. Bastará usar estes três comandos simples no terminal:
+1. git add . (para preparar as novidades)
+2. git commit -m "Explique o que você mudou" (para salvar a alteração)
+3. git push (para enviar direto para essa página da foto)
